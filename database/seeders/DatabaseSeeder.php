@@ -22,7 +22,7 @@ class DatabaseSeeder extends Seeder
 
     User::factory()->create([
       'name' => 'Luis Franco (Fertinal)',
-      'email' => 'luisfranco@fertinal.com.mx',
+      'email' => 'lffrancoj@fertinal.com',
       'password' => str()->random(16),
     ]);
   }
